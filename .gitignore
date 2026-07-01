@@ -1,0 +1,12 @@
+# virtual environment
+venv/
+
+# environment variables
+.env
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# logs
+trading_bot.log
